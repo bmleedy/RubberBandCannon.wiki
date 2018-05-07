@@ -1,6 +1,9 @@
 # Welcome to the RubberBandCannon wiki!
 
-Click on the links below to get started on your DIY Rubber band launcher.
+The RubberBandCannon comes in 3 levels of difficulty. Click on the links below to get started on your DIY Rubber band launcher.
+* [Easy DIY](Handler will open the Hatch. (still need to be figured out if controlled from the app)
+* Maker Special (medium)
+* MAX DIY
 
 ## EASY DIY
 
