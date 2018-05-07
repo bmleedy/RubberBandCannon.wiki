@@ -1,4 +1,66 @@
-Welcome to the RubberBandCannon wiki!
+# Welcome to the RubberBandCannon wiki!
+
+Click on the links below to get started on your DIY Rubber band launcher.
+
+## EASY DIY
+
+**(Table with red-green-yellow requirements to do this.)**
+
+You would like to skip all of the soldering and programming and get straight to the fun.  You will spend less than 15 minutes connecting the cannon to your home WiFi following our easy YouTube Video.  When you're done playing with your new toy, decorate or customize your device yourself or with ideas from this wiki!
+
+* Plug it in and Connect to your home WiFi.
+* play!
+* Learn about the parts!
+* Customize your cannon with pro tips!
+
+## Maker Special
+
+**(Table with red-green-yellow requirements to do this.)**
+
+You want to build a cool DIY electronics project and maybe write some awesome software to customize your device but you don't want to build your own circuit board and manufacture your own parts.  No problem!  
+
+Click here if you purchased the Maker Special.  You will:
+* Learn about the parts!
+* Assemble the mechanical parts
+* Hook up wires to the motors and servos
+* Plug it in and connect to your home wifi!
+* play!
+* Customize your cannon with pro tips!
+* Learn how to change and install software!
+* Try your first "software mod"
+
+## MAX DIY
+
+**(Table with red-green-yellow requirements to do this.)**
+
+You are a hard-core DIY-er who is not afraid to solder your own circuit board, assemble mechanical parts (requires a phillips screwdriver), and compile your own Arduino code.  Because you are doing a lot of the work for us, it's also the cheapest option.
+
+Click here if you purchased a MAX DIY kit (box of parts).  You will:
+* Learn about the parts!
+* Solder components onto your own circuit board
+* Assemble your mechanical components
+* Download a copy of the software from GitHub, build it, and load it onto the device
+* Test, debug, and modify your device
+* Plug it in and connect to your home WiFi
+* play!
+* Customize your cannon with pro tips!
+* Try your first "software mod"
+* Add features to our software and submit a pull request to make it better!
+
+
+## Target Setup
+
+How to use this wiki
+
+# Symbols 
+
+* Dive Deep - In sections that look like this, you will find a paragraph that explains something interesting
+* Tinker Idea - In sections that look like this, you will find a paragraph
+* Learn more - 
+
+
+
+
 
 ### TODO List
 * Get robot working after refactor
