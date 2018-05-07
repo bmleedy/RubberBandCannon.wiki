@@ -6,7 +6,7 @@ The RubberBandCannon comes in 3 levels of difficulty. Click on the links below t
 * [MAX DIY](https://github.com/bmleedy/RubberBandCannon/wiki#max-diy) ([Thomas Edison](https://en.wikipedia.org/wiki/Thomas_Edison))
 
 ## EASY DIY
-
+**(Picture of exactly what ships with "easy" package.)**
 **(Table with red-green-yellow requirements to do this.)**
 
 You would like to skip all of the soldering and programming and get straight to the fun.  You will spend less than 15 minutes connecting the cannon to your home WiFi following our easy YouTube Video.  When you're done playing with your new toy, decorate or customize your device yourself or with ideas from this wiki!
@@ -17,7 +17,7 @@ You would like to skip all of the soldering and programming and get straight to 
 * Customize your cannon with pro tips!
 
 ## Maker Special
-
+**(Picture of exactly what ships with "maker" package.)**
 **(Table with red-green-yellow requirements to do this.)**
 
 You want to build a cool DIY electronics project and maybe write some awesome software to customize your device but you don't want to build your own circuit board and manufacture your own parts.  No problem!  
@@ -34,6 +34,7 @@ Click here if you purchased the Maker Special.  You will:
 
 ## MAX DIY
 
+**(Picture of exactly what ships with "Edison" package.)**
 **(Table with red-green-yellow requirements to do this.)**
 
 You are a hard-core DIY-er who is not afraid to solder your own circuit board, assemble mechanical parts (requires a phillips screwdriver), and compile your own Arduino code.  Because you are doing a lot of the work for us, it's also the cheapest option.
