@@ -1,9 +1,9 @@
 # Welcome to the RubberBandCannon wiki!
 
 The RubberBandCannon comes in 3 levels of difficulty. Click on the links below to get started on your DIY Rubber band launcher.
-* [Easy DIY](Handler will open the Hatch. (still need to be figured out if controlled from the app)
-* Maker Special (medium)
-* MAX DIY
+* [Easy DIY](https://github.com/bmleedy/RubberBandCannon/wiki#easy-diy) (easy)
+* [Maker Special](https://github.com/bmleedy/RubberBandCannon/wiki#maker-special) (medium)
+* [MAX DIY](https://github.com/bmleedy/RubberBandCannon/wiki#max-diy) ([Thomas Edison](https://en.wikipedia.org/wiki/Thomas_Edison))
 
 ## EASY DIY
 
