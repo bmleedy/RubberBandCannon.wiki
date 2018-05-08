@@ -12,7 +12,7 @@ The RubberBandCannon comes in 3 levels of difficulty. Click on the links below t
 You would like to skip all of the soldering and programming and get straight to the fun.  You will spend less than 15 minutes connecting the cannon to your home WiFi following our easy YouTube Video.  When you're done playing with your new toy, decorate or customize your device yourself or with ideas from this wiki!
 
 * [Plug it in and Connect to your home WiFi.](https://github.com/bmleedy/RubberBandCannon/wiki/Power-up-and-Connect-To-WiFi)
-* play!
+* [Play](Play-With-Your-Device)!
 * Learn about the parts!
 * Customize your cannon with pro tips!
 
@@ -27,7 +27,7 @@ Click here if you purchased the Maker Special.  You will:
 * Assemble the mechanical parts
 * Hook up wires to the motors and servos
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
-* play!
+* [Play](Play-With-Your-Device)!
 * Customize your cannon with pro tips!
 * Learn how to change and install software!
 * Try your first "software mod"
@@ -46,7 +46,7 @@ Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * Download a copy of the software from GitHub, build it, and load it onto the device
 * Test, debug, and modify your device
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
-* play!
+* [Play](Play-With-Your-Device)!
 * Customize your cannon with pro tips!
 * Try your first "software mod"
 * Add features to our software and submit a pull request to make it better!
