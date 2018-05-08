@@ -77,6 +77,7 @@ Mac: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jp
 1. In your browser, type in the IP address of your device
 
 ![address bar](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/address_bar.jpeg)
+
 2. Voila!  You're now connected to your RubberBandCannon through your home WiFi network!
 
 > **So what's happening here?**
