@@ -39,3 +39,36 @@ If you want to buy your own motor and try it out, [Adafruit Industries has a fan
 # Web Pages
 
 # Programming with Arduino
+
+ * RESEARCH LINKS: 
+ *     https://github.com/sleemanj/ESP8266_Simple/blob/master/README.md <br>
+ *     https://nurdspace.nl/ESP8266 <br>
+ *     http://www.electrodragon.com/w/images/f/ff/4a-esp8266_at_instruction_set_en_%281%29.pdf <br>
+ *     https://github.com/sleemanj/ESP8266_Simple/blob/master/arduino-wiring-diagram.jpg <br>
+ *     https://smile.amazon.com/gp/product/B01EA3UJJ4/ref=oh_aui_detailpage_o02_s00?ie=UTF8&psc=1 <br>
+ *     https://hackingmajenkoblog.wordpress.com/2016/02/04/the-evils-of-arduino-strings/ <br>
+ *     https://www.youtube.com/watch?v=ETLDW22zoMA&t=9s <br>
+ * 
+ * ESP8266 SETUP:
+ *     Default baud rate on the chips: 115200bps
+ *     To enable the chips: set all middle pins to +3.3v
+ *     Default baud rate is 115200 (software serial port is flaky at this rate)
+ *     Use AT+UART_DEF=19200,8,1,0,0 to switch to 19200
+ * 
+ * SOFTWARESERIAL SETUP:
+ *  The pin used for RX must support change interrupts: 
+ *                https://playground.arduino.cc/Code/Interrupts 
+ *                
+ *                
+ * REFERENCE LINKS: 
+ *        https://os.mbed.com/users/wim/notebook/sc16is750-i2c-or-spi-to-uart-bridge/
+ *        https://www.nxp.com/docs/en/brochure/75015676.pdf
+ *        https://www.maximintegrated.com/en/products/interface/controllers-expanders/MAX3107.html
+ *        https://forum.arduino.cc/index.php?topic=419359.0
+ *        http://arduino-esp8266.readthedocs.io/en/latest/PROGMEM.html
+ * Add start-line per https://tools.ietf.org/html/rfc2616#page-31 
+ * ref: https://www.arduino.cc/reference/en/language/variables/utilities/progmem/
+ * https://tools.ietf.org/html/rfc2616#page-31
+ * http://www.nongnu.org/avr-libc/user-manual/group__avr__pgmspace.html
+ * https://www.w3schools.com/jquery/jquery_ajax_intro.asp
+ * https://www.w3schools.com/jquery/jquery_examples.asp
