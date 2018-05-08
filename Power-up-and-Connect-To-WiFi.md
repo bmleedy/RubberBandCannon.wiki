@@ -25,23 +25,23 @@ In this step, you will connect your RubberBandCannon to wall power and your loca
   * The turret elevation servo should "center" **Photo Here**
   * The "trigger" servo should move to the "armed position" **Photo Here**
   * After a minute, you should detect a new WiFi Access point, named "cannon_ap" 
-Mac Menu: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jpeg) iPhone Menu:
+
+Mac: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jpeg) iPhone:
 ![iPhone WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/iphone_wifi.PNG)
   > If all of these things to not happen, visit the TROUBLESHOOTING page to de-bug the problem.  If you purchased the EASY DIY kit, you can skip straight to the CONTACT SUPPORT step.
 
 ### Step 2: Set up WiFi.
 
-1. On your device, connect to the "cannon_ap" WiFi network. 
-  * **PC Photo Here** 
-  * **iPhone Photo Here**
-2. Enter the default password for the cannon_ap network when you are prompted: "cannon_pass_!@#$"
+1. On your device, connect to the "cannon_ap" WiFi network. (see photos above for example menus)
+2. Enter the password for the cannon_ap network when you are prompted: "cannon_pass_!@#$"
+![Wifi Prompt](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/wifi_password.jpeg)
 
 ### Step 3: Connect to your RubberBandCannon
 1. On the web browser of the device connected to "cannon_ap", open a web browser.
 2. Type the following URL into the web browser's address bar and click "go": http://192.168.4.1:8080
-  * **Photo Here**
+![address bar](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/address_bar.jpeg)
 3. You will arrive at the targeting page for the RubberBandCannon.
-  * **Photo Here**
+![Targeting Page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page.jpeg)
   > It's totally ok if you want to play with your device for a while at this point.  Go ahead, we'll wait.
 **Add a paragraph about what's happening here**
 
