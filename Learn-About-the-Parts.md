@@ -2,7 +2,7 @@
 This page is a summary discussion of the research we did to design the RubberBandCannon with helpful links which you can use to learn more about all of the hardware and software that makes up the whole system.
 
 There are **far better resources than this wiki** to learn about the rest of the world of DIY smart electronics.  Here are our absolute favorites:
-* https://learn.adafruit.com/ is a wonderland of project ideas linked with step-by-step directions linked with a nice little web store to buy the parts you need.  We recommend begginers start here: https://learn.adafruit.com/series/ladyadas-learn-arduino
+* https://learn.adafruit.com/ is a wonderland of project ideas linked with step-by-step directions linked with a nice little web store to buy the parts you need.  We recommend begginers start [here](https://learn.adafruit.com/series/ladyadas-learn-arduino  When you're ready to dive deeper, go for the tutorials [here(https://learn.adafruit.com/series/learn-arduino).
 * https://www.w3schools.com/ teaches you how to do web developer stuff. They have examples and tutorials for all website technologies.  The best part is the "Try It Yourself" feature where you get to play with the code they're teaching right there on the tutorial page.  Their tutorials were crucial for the development of the RubberBandCannon.
 
 # 3D Printing
