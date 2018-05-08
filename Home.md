@@ -50,16 +50,12 @@ Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * [Learn how to change and install software](Download-and-Install-the-code)!
 
 
-## Target Setup
+## BONUS ITEM: Paper targets
 
-How to use this wiki
+Check out the instructions [here](Play-With-Your-Device#step-2-assemble-the-targets) for directions to assemble the targets.
 
 # Symbols 
-
-* Dive Deep - In sections that look like this, you will find a paragraph that explains something interesting
-* Tinker Idea - In sections that look like this, you will find a paragraph
-* Learn more - 
-
+**TODO: Add key here!!!!!**
 
 
 
