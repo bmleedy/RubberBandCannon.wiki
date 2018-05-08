@@ -7,7 +7,11 @@ The RubberBandCannon comes in 3 levels of difficulty. Click on the links below t
 
 ## EASY DIY
 **(Picture of exactly what ships with "easy" package.)**
-**(Table with red-green-yellow requirements to do this.)**
+
+| Difficulty  |   Skills Needed   |     Cost      | Tools         |
+|:-----------:|:-----------------:|:-------------:|:-------------:|
+| Easy        | Web browser       |    Higher     | Laptop        |
+|             | WiFi router setup |               | Safety Glasses|
 
 You would like to skip all of the soldering and programming and get straight to the fun.  You will spend less than 15 minutes connecting the cannon to your home WiFi following our easy YouTube Video.  When you're done playing with your new toy, decorate or customize your device yourself or with ideas from this wiki!
 
@@ -18,7 +22,15 @@ You would like to skip all of the soldering and programming and get straight to 
 
 ## Maker Special
 **(Picture of exactly what ships with "maker" package.)**
-**(Table with red-green-yellow requirements to do this.)**
+
+|   Difficulty   |       Skills Needed       |     Cost      | Tools                       |
+|:--------------:|:-------------------------:|:-------------:|:---------------------------:|
+| Medium         | Web browser               |    Medium     | Laptop                      |
+| (casual DIYer) | WiFi router setup         |               | Safety Glasses              |
+|                | Basic mechanical assembly |               | Screwdriver                 |
+|                | Installing software       |               | Mini USB cable (optional)   |
+|                |                           |               | Super Glue (optional)       |
+|                |                           |               | Paint/Stickers (optional)   |
 
 You want to build a cool DIY electronics project and maybe write some awesome software to customize your device but you don't want to build your own circuit board and manufacture your own parts.  No problem!  
 
@@ -34,9 +46,20 @@ Click here if you purchased the Maker Special.  You will:
 ## MAX DIY
 
 **(Picture of exactly what ships with "Edison" package.)**
-**(Table with red-green-yellow requirements to do this.)**
 
-You are a hard-core DIY-er who is not afraid to solder your own circuit board, assemble mechanical parts (requires a phillips screwdriver), and compile your own Arduino code.  Because you are doing a lot of the work for us, it's also the cheapest option.
+|   Difficulty     |       Skills Needed       |     Cost      | Tools                       |
+|:----------------:|:-------------------------:|:-------------:|:---------------------------:|
+| Advance          | Web browser               |    Cheap      | Laptop                      |
+|(you build radios)| WiFi router setup         |               | Safety Glasses              |
+|                  | Basic mechanical assembly |               | Screwdriver                 |
+|                  | Installing software       |               | Mini USB cable              |
+|                  | Soldering (circuit boards)|               | Super Glue (optional)       |
+|                  |                           |               | Paint/Stickers (optional)   |
+|                  |                           |               | Soldering Station (fine tip)|
+|                  |                           |               | Solder                      |
+|                  |                           |               | Needle Nose Pliers          |
+
+You are a hard-core DIY-er who is not afraid to solder your own circuit board, assemble mechanical parts (requires a phillips screwdriver), and compile your own Arduino code.  Because you are doing a lot of the work for us, it's also the cheapest option.  The kit is cheaper than you can buy the parts in small quantities separately.
 
 Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * [Learn about the parts](Learn-About-the-Parts)!
