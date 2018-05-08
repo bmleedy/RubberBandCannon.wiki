@@ -11,96 +11,57 @@ In this step, you will learn how to safely use the RubberBandCannon.
 
 # Steps
 
-### Step 1: Connect your device to power.
-
-1. Plug the round connector of the AC power adaptor into the corresponding Jack on 
-  * **Photo Here**
-2. Plug the AC adaptor into the wall
-  * **Photo Here**
+### Step 1: Read these safety instructions!
 ------------
 ![caution](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/caution_sign.jpg)
-**IF YOU SOLDERED THE BOARD YOURSELF** - Shorts and bad connections from soldering mistakes can cause permanent damage to your board when you power up!  Pay close attention to any smells, smoke, or heat coming from your board or power supply!
+**USE SAFETY GLASSES!** - Rubber bands launched by the RubberBandCannon move just as fast as rubber bands launched from your middle-shool nemesis.  If a rubber band hits a person, insect, animal in the eye, it could cause blindness.  DO NOT operate the RubberBandCannon around humans who are not wearing eye protection.
+------------
+------------
+![caution](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/caution_sign.jpg)
+**ALLERGEN WARNING!** - Rubber bands shipped with your kit are made of natural latex rubber.  If you have an allergy to latex, please replace the rubber bands included with the kit with a rubber band that is safe for you.
+------------
+------------
+![caution](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/caution_sign.jpg)
+**CHOKING HAZARD!** - Rubber bands are a potential choking hazard for children, animals, and adults.  DO NOT leave rubber bands on the floor or anywhere they might be accessible to children under 3 or pets.  DO NOT fire a rubber band at any human or animal's face.  Also, DO NOT attempt to catch a rubber band in your mouth.
 ------------
 
-3. What should happen when you plug in:
-  * Lights on the circuit board should illuminate
-  * The turret elevation servo should "center"
-  * The "trigger" servo should move to the "armed position"
-  * After a minute, you should detect a new WiFi Access point, named "cannon_ap" 
+  > Please, follow proper [DIY safety paranoia](https://www.familyhandyman.com/smart-homeowner/home-safety-tips/diy-safety-tips/view-all/).  DIY electrical devices can burn your house down.  Charging [batteries can explode](https://www.techradar.com/news/samsung-galaxy-note-7-battery-fires-heres-why-they-exploded).  Flying rubber bands can hit you in the eye.  Rubber bands are a choking hazard.  Powered mechanical parts can pinch you. If you are in any doubt about how to safely use the device you built, **use good judgment and be paranoid about safety**.
 
-Mac: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jpeg) iPhone:
-![iPhone WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/iphone_wifi.PNG)
-  > If all of these things to not happen, visit the TROUBLESHOOTING page to de-bug the problem.  If you purchased the EASY DIY kit, you can skip straight to the CONTACT SUPPORT step.
+### Step 2: Assemble the targets
+---------------------
+**TODO:**  Design targets and add instructions.
+---------------------
 
-### Step 2: Set up WiFi.
+### Step 3: Load the RubberBandCannon
+* Loop the rubber band around the front of the cannon barrel.
+* Pull the rubber band over the trigger servo cam
+  * TIP - wrap the rubber band end around the cam part, not the round shaft
 
-1. On your device, connect to the "cannon_ap" WiFi network. (see photos above for example menus)
-2. Enter the password for the cannon_ap network when you are prompted: `cannon_pass_!@#$`
+---------------------
+**TODO:**  Add the right and wrong way to attach the topics.
+---------------------
 
-![Wifi Prompt](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/wifi_password.jpeg)
-
-### Step 3: Connect to your RubberBandCannon
-1. On the web browser of the device connected to "cannon_ap", open a web browser.
-2. Type the following URL into the web browser's address bar and click "go": http://192.168.4.1:8080
-![address bar](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/address_bar.jpeg)
-3. You will arrive at the targeting page for the RubberBandCannon.
-![Targeting Page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page.jpeg)
-  > It's totally ok if you want to play with your device for a while at this point.  Go ahead, we'll wait.
+### Step 4: Steer the turret
+Press the buttons on the targeting page to move your turret.  Here are some tips:
+* The turret will move a certain amount with each button press
+* The system works best if you press the button, wait till the turret moves, then press again (we're working on speeding this up!)
+* If the page gets "stuck", try reloading the page on your browser (press F5)
 
 
+![targeting page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page.jpeg)
 
-### Step 4: Connect your RubberBandCannon to your WiFi network.
-1. Now click on the configuration link at the top of the page.
+------------
+**NOTE** - The right-left pan function does not have a software limit.  If you spin it too far around, you may damage the wires between the circuit board and the servos on the turret.
+------------
 
-![config_link](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page_with_link_arrow.jpg)
+### Step 5: Fire!
+When you're ready to launch the rubber band, press the red FIRE button on the webpage.  The trigger servo will release forward, hold for 1 second, then return to the back "armed" position.
 
-2. You are now on the configuration page.  At the bottom of the page, you will see two text input boxes for "SSID" and "Password".  
-
-![setup fields](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page_with_link_arrow.jpg)
-
-3. Enter your WiFi access point's network name and password in the corresponding fields then click "submit".
-
-![network entries](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/network_entries.jpeg)
-
-4. Refresh the page to re-load the network settings in the top section. Be sure to make note of the IP address of your device on the network.
-
-![ip address on config page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/config_page_with_ip.jpg)
-
-5. Check that the network status says "Connected"
-6. Now re-connect your web browser device back to your home WiFi Network
-
-> **So what's happening here?**
-> Your RubberBandCannon acts as a [WiFi](https://www.scientificamerican.com/article/how-does-wi-fi-work/) access point, like your home router.  Unlike your home WiFi router, the RubberBandShooter WiFi network does not connect to the internet.  When you connected your browser (laptop, phone, etc) onto the "cannon_ap" network, you joined a teeny two-device network that only has your browsing device and the RubberBandCannon on it.  The RubberBandCannon controls this network and always gives itself the [IP address](https://computer.howstuffworks.com/internet/basics/question549.htm) "192.168.4.1", so you can find it easily.  You can always hop on this small private network and play with your RubberBandCannon or change its settings, but you won't be able to browse the internet while you're doing that.  It's way more convenient to connect your RubberBandCannon to your home WiFi network along with all of your other devices, which is what you'll do in Step 5. 
+![Fire Button](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page+copy.jpg)
 
 
-### Step 5: Connect to your RubberBandCannon on your home WiFi Network
-1. In your browser, type in the IP address of your device
+### Step 6: Repeat! 
 
-![address bar](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/address_bar.jpeg)
-
-2. Voila!  You're now connected to your RubberBandCannon through your home WiFi network!
-
-> **So what's happening here?**
-> When you point your web browser to the web address of your RubberBandCannon and press "go" it makes an [HTTP GET](https://learn.onemonth.com/understanding-http-basics/) request over your network to the device at the ip address of the RubberBandCannon.  The Microcontroller device in your RubberBandCannon receives that GET request and sends back the code for a web page.  If you want to see what the website code looks like, or if you want to tinker with the way the pages look, you can check it out [right here](https://github.com/bmleedy/RubberBandCannon/tree/master/arduino/ESP8266_webserver/html). If you want a full rundown of how internet requests work, there's a great Stanford class reading available [here](https://web.stanford.edu/class/msande91si/www-spr04/readings/week1/InternetWhitepaper.htm) If you want to learn how to edit HTML pages like the ones on the RubberBandCannon, I highly recommend watching this [3-minute youtube video](https://www.youtube.com/watch?v=CKlh1lwe2rY) by Daniel Davis then check out the [W3 Schools interactive Introduction to HTML](https://www.w3schools.com/html/html_intro.asp)
-
-
-### OPTIONAL ADVANCED Step 6: Reserve an IP address for your RubberBandCannon
-> When you connect a device to your home WiFi router, the router assigns it a unique address, called an IP Address (link).  This Function is called "DHCP" (link).  The "D" in DHCP stands for "Dynamic" and means that the IP address for your device can be changed by the router.  If you're using the IP address for your device to find it with your web browser, that's not ideal since it might change and you won't know what the new IP address is!  In this step we'll "reserve" an IP address for your RubberBandCannon on your router so that it will not change on you.  This step will be 100% dependent on the capabilities and settings of your home WiFi Router.  *If you can't log into your router and change the settings, you won't be able to complete this step*.
-
-**These instructions are vague by design.  The exact steps are going to be specific to your home network setup and your home WiFi Access Point/Router hardware. Please do not contact us about how to set up your specific router - you are the owner of your own network!**
-1. Browse to your home WiFi router's web interface on a web browser.
- * TIP: routers can usually be found at the ".1" ip address of your home network.  Whatever the first 3 numbers (called "octets" in the IP address of your device, replace the last number with a "1") and try to browse to it. So if you laptop or phone IP address is 192.168.1.25, you should try opening a browser window to http://192.168.1.1 .
- * TIP: you cannot perform this step if you are on a VPN.  Turn off any VPN's on your machine before starting.
-2. When you're prompted for a username and password, enter it to get to the settings menu.
- * TIP: If you have never set the username and password for your WiFi router, probably no one has.  [Google Search](https://www.google.com/) the product documentation for your router model to figure out what the default login and password are.
- * IMPORTANT TIP: If your router still has the default password, **Take the time right now and change your password!**  Attackers use default passwords to hack routers and turn them into malicious "[botnets](https://searchsecurity.techtarget.com/definition/botnet)".  Don't be a victim, change your password!
- * Most routers have a "factory reset" button on them.  If you want to erase all of the settings on the router and re-set up your network, this is the sure-fire way of re-setting your router's passwords back to the defaults.  BEWARE, though.  **If you mess with your router settings and do not know what you are doing, you may not be able to watch Netflix again until you pay a professional, or your teenage nephew, to come fix the internet for you!**
-3. If the web interface has one, click on the "Advanced" settings menu or tab.
-4. Now, look around for a menu that says something like "DHCP Settings" or "LAN Settings".  You are trying to find an interface that let's you enter a [MAC address](https://www.youtube.com/watch?v=UrG7RTWIJak) and IP address to pair.  That's you're "reservation" of that IP address for your device's MAC address.
-* Here's an example router setup page with reservation menu set up for a RubberBandCannon:
-
-![netgear_settings](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/netgear.jpeg) 
-5. Once you've inputted your setting and pressed "save" you are done!
-
+Have fun!
 
 
