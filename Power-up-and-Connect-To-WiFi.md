@@ -1,5 +1,5 @@
 # What you will do
-In this step, you will connect your RubberBandCannon to wall power and your local WiFi network.  You will also create a link to your device so that you can connect
+In this step, you will connect your RubberBandCannon to wall power and your local WiFi network.
 
 # What you need
 
