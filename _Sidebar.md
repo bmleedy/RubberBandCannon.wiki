@@ -1,0 +1,1 @@
+1. [Connect Power](#step-1-connect-your-device-to-power)
