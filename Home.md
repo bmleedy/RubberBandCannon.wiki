@@ -13,7 +13,7 @@ You would like to skip all of the soldering and programming and get straight to 
 
 * [Plug it in and Connect to your home WiFi.](https://github.com/bmleedy/RubberBandCannon/wiki/Power-up-and-Connect-To-WiFi)
 * [Play](Play-With-Your-Device)!
-* Learn about the parts!
+* [Learn about the parts](Learn-About-the-Parts)!
 * Customize your cannon with pro tips!
 
 ## Maker Special
@@ -23,7 +23,7 @@ You would like to skip all of the soldering and programming and get straight to 
 You want to build a cool DIY electronics project and maybe write some awesome software to customize your device but you don't want to build your own circuit board and manufacture your own parts.  No problem!  
 
 Click here if you purchased the Maker Special.  You will:
-* Learn about the parts!
+* [Learn about the parts](Learn-About-the-Parts)!
 * Assemble the mechanical parts
 * Hook up wires to the motors and servos
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
@@ -40,7 +40,7 @@ Click here if you purchased the Maker Special.  You will:
 You are a hard-core DIY-er who is not afraid to solder your own circuit board, assemble mechanical parts (requires a phillips screwdriver), and compile your own Arduino code.  Because you are doing a lot of the work for us, it's also the cheapest option.
 
 Click here if you purchased a MAX DIY kit (box of parts).  You will:
-* Learn about the parts!
+* [Learn about the parts](Learn-About-the-Parts)!
 * Solder components onto your own circuit board
 * Assemble your mechanical components
 * Download a copy of the software from GitHub, build it, and load it onto the device
