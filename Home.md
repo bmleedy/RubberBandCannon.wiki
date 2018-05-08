@@ -24,8 +24,7 @@ You want to build a cool DIY electronics project and maybe write some awesome so
 
 Click here if you purchased the Maker Special.  You will:
 * [Learn about the parts](Learn-About-the-Parts)!
-* Assemble the mechanical parts
-* Hook up wires to the motors and servos
+* [Assemble your components](Assemble-the-mechanical-parts).
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
 * [Play](Play-With-Your-Device)!
 * Customize your cannon with pro tips!
@@ -42,7 +41,7 @@ You are a hard-core DIY-er who is not afraid to solder your own circuit board, a
 Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * [Learn about the parts](Learn-About-the-Parts)!
 * Solder components onto your own circuit board
-* Assemble your mechanical components
+* [Assemble your components](Assemble-the-mechanical-parts).
 * Download a copy of the software from GitHub, build it, and load it onto the device
 * Test, debug, and modify your device
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
