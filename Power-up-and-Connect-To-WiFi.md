@@ -19,7 +19,7 @@ In this step, you will connect your RubberBandCannon to wall power and your loca
   * **Photo Here**
 ------------
 ![caution](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/caution_sign.jpg)
-**IF YOU SOLDERED THE BOARD YOURSELF** - Soldering mistakes can cause permanent damage to your board when you power up!  Pay close attention to any smells, smoke, or heat coming from your board or power supply!
+**IF YOU SOLDERED THE BOARD YOURSELF** - Shorts and bad connections from soldering mistakes can cause permanent damage to your board when you power up!  Pay close attention to any smells, smoke, or heat coming from your board or power supply!
 ------------
 
 3. What should happen when you plug in:
