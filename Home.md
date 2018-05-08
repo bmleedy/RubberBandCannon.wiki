@@ -8,7 +8,7 @@ The RubberBandCannon comes in 3 levels of difficulty. Click on the links below t
 ## EASY DIY
 **(Picture of exactly what ships with "easy" package.)**
 
-| Difficulty  |   Skills Needed   |     Cost      | Tools         |
+| Difficulty  |   Skills Needed   |     Cost      | Tools Needed  |
 |:-----------:|:-----------------:|:-------------:|:-------------:|
 | Easy        | Web browser       |    Higher     | Laptop        |
 |             | WiFi router setup |               | Safety Glasses|
@@ -23,7 +23,7 @@ You would like to skip all of the soldering and programming and get straight to 
 ## Maker Special
 **(Picture of exactly what ships with "maker" package.)**
 
-|   Difficulty   |       Skills Needed       |     Cost      | Tools                       |
+|   Difficulty   |       Skills Needed       |     Cost      | Tools Needed                |
 |:--------------:|:-------------------------:|:-------------:|:---------------------------:|
 | Medium         | Web browser               |    Medium     | Laptop                      |
 | (casual DIYer) | WiFi router setup         |               | Safety Glasses              |
@@ -47,7 +47,7 @@ Click here if you purchased the Maker Special.  You will:
 
 **(Picture of exactly what ships with "Edison" package.)**
 
-|   Difficulty     |       Skills Needed       |     Cost      | Tools                       |
+|   Difficulty     |       Skills Needed       |     Cost      | Tools Needed                |
 |:----------------:|:-------------------------:|:-------------:|:---------------------------:|
 | Advance          | Web browser               |    Cheap      | Laptop                      |
 |(you build radios)| WiFi router setup         |               | Safety Glasses              |
