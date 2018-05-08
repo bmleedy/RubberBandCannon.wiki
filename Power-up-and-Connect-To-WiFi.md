@@ -53,15 +53,19 @@ Mac: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jp
 1. Now click on the configuration link at the top of the page.
 
 ![config_link](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page_with_link_arrow.jpg)
+
 2. You are now on the configuration page.  At the bottom of the page, you will see two text input boxes for "SSID" and "Password".  
 
 ![setup fields](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page_with_link_arrow.jpg)
+
 3. Enter your WiFi access point's network name and password in the corresponding fields then click "submit".
 
 ![network entries](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/network_entries.jpeg)
+
 4. Refresh the page to re-load the network settings in the top section. Be sure to make note of the IP address of your device on the network.
 
 ![ip address on config page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/config_page_with_ip.jpg)
+
 5. Check that the network status says "Connected"
 6. Now re-connect your web browser device back to your home WiFi Network
 
