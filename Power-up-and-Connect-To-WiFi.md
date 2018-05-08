@@ -1,7 +1,5 @@
 # What you will do
-<p style="color:red;">
 In this step, you will connect your RubberBandCannon to wall power and your local WiFi network.  You will also create a link to your device so that you can connect
-</p>
 
 # What you need
 
@@ -18,12 +16,12 @@ In this step, you will connect your RubberBandCannon to wall power and your loca
 1. Plug the round connector of the AC power adaptor into the corresponding Jack on 
   * **Photo Here**
 2. Plug the AC adaptor into the wall
-------------
-<span>style="background-color:powderblue;">
-![bang](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/exclamation.jpeg)
-**NOTE:** If you soldered the board yourself, soldering mistakes can cause permanent damage to your board!  Pay close attention to any smells, smoke, or heat coming from your board!</span>
-------------
   * **Photo Here**
+------------
+![bang](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/exclamation.jpeg)
+**NOTE:** If you soldered the board yourself, soldering mistakes can cause permanent damage to your board!  Pay close attention to any smells, smoke, or heat coming from your board!
+------------
+
 3. What should happen:
   * Lights on the circuit board should illuminate **Photo Here**
   * The turret elevation servo should "center" **Photo Here**
