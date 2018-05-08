@@ -1,7 +1,7 @@
 # What you will do
-<span style="color:red;">
+<p style="color:red;">
 In this step, you will connect your RubberBandCannon to wall power and your local WiFi network.  You will also create a link to your device so that you can connect
-</span>
+</p>
 
 # What you need
 
