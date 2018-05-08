@@ -1,7 +1,7 @@
 # What you will do
-
+<span style="color:red;">
 In this step, you will connect your RubberBandCannon to wall power and your local WiFi network.  You will also create a link to your device so that you can connect
-
+</span>
 
 # What you need
 
@@ -18,7 +18,11 @@ In this step, you will connect your RubberBandCannon to wall power and your loca
 1. Plug the round connector of the AC power adaptor into the corresponding Jack on 
   * **Photo Here**
 2. Plug the AC adaptor into the wall
-  > NOTE: If you soldered the board yourself, soldering mistakes can cause permanent damage to your board!  Pay close attention to any smells, smoke, or heat coming from your board!
+------------
+<span>style="background-color:powderblue;">
+![bang](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/exclamation.jpeg)
+**NOTE:** If you soldered the board yourself, soldering mistakes can cause permanent damage to your board!  Pay close attention to any smells, smoke, or heat coming from your board!</span>
+------------
   * **Photo Here**
 3. What should happen:
   * Lights on the circuit board should illuminate **Photo Here**
@@ -43,7 +47,9 @@ Mac: ![Mac WiFi](https://s3-us-west-2.amazonaws.com/rubberbandcannon/mac_wifi.jp
 3. You will arrive at the targeting page for the RubberBandCannon.
 ![Targeting Page](https://s3-us-west-2.amazonaws.com/rubberbandcannon/Wiki/targeting_page.jpeg)
   > It's totally ok if you want to play with your device for a while at this point.  Go ahead, we'll wait.
-**Add a paragraph about what's happening here**
+
+
+
 
 
 ### Step 4: Connect your RubberBandCannon to your WiFi network.
