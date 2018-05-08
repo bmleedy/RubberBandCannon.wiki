@@ -28,8 +28,8 @@ Click here if you purchased the Maker Special.  You will:
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
 * [Play](Play-With-Your-Device)!
 * Customize your cannon with pro tips!
-* Learn how to change and install software!
-* Try your first "software mod"
+* [Learn how to change and install software](Download-and-Install-the-code)!
+
 
 ## MAX DIY
 
@@ -47,8 +47,7 @@ Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
 * [Play](Play-With-Your-Device)!
 * Customize your cannon with pro tips!
-* Try your first "software mod"
-* Add features to our software and submit a pull request to make it better!
+* [Learn how to change and install software](Download-and-Install-the-code)!
 
 
 ## Target Setup
