@@ -26,7 +26,7 @@ Click here if you purchased the Maker Special.  You will:
 * Learn about the parts!
 * Assemble the mechanical parts
 * Hook up wires to the motors and servos
-* Plug it in and connect to your home wifi!
+* [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
 * play!
 * Customize your cannon with pro tips!
 * Learn how to change and install software!
@@ -45,7 +45,7 @@ Click here if you purchased a MAX DIY kit (box of parts).  You will:
 * Assemble your mechanical components
 * Download a copy of the software from GitHub, build it, and load it onto the device
 * Test, debug, and modify your device
-* Plug it in and connect to your home WiFi
+* [Plug it in and connect to your home wifi!](Power-up-and-Connect-To-WiFi)
 * play!
 * Customize your cannon with pro tips!
 * Try your first "software mod"
